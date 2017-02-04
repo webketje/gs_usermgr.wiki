@@ -1,4 +1,3 @@
-# Unauthorized page
 If, for example, a user does not have access to `admin/pages.php`, but loads the URL in the browser address bar manually, he will be redirected to the `admin/unauthorized.php` page. If for some reason UsrMgr doesn't find the page, it will fall back to a blank page with the message '403 Unauthorized'.
 
 ## Setting your own content for the unauthorized.php page
