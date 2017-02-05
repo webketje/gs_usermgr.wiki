@@ -1,6 +1,7 @@
 # GS UserMgr
 GS UserMgr is an attempt at a more flexible and modern user management system to replace the somewhat outdated GetSimple CMS [MultiUser plugin](http://get-simple.info/extend/plugin/multi-user/133/). Requires PHP 5.3+ and has following features:
 
+* 30 standard permissions, 5 standard user groups (admin, developer, webmaster, publisher, guest).
 * A customizable `unauthorized.php` admin page.
 * PHP functions to create users, register user groups, permissions.
 * PHP hooks (page-access, permissions-hook, permissions-css, permissions-js)
