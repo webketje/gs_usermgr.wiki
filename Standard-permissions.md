@@ -1,46 +1,103 @@
+**In the screenshots, the red squares indicate what will be hidden if the permission is denied**
 ### Pages tab
-access_pages.php  
-access_edit.php  
-access_menu-manager.php  
-edit_existing_page  
-delete_page  
-edit_page_options  
 
-### Upload tab
-upload.php
-access_upload.php  
-upload_file  
-create_new_folder  
-delete_uploads  
+<dl>
+    <dt>access_pages.php</dt>
+    <dd>When denied, the <kbd>Pages</kbd> tab in the top navigation is inaccessible.</dd>
+    <dt>access_edit.php</dt>
+    <dd></dd>
+    <dt>access_menu-manager.php</dt>
+    <dd></dd>
+    <dt>edit_existing_page</dt>
+    <dd></dd>
+    <dt>delete_page</dt>
+    <dd></dd>
+    <dt>edit_page_options</dt>
+    <dd></dd>
+</dl>
+<hr>
+
+### Files tab
+
+<dl>
+    <dt>access_upload.php</dt>
+    <dd>When denied, the <kbd>Files</kbd> tab in the top navigation is hidden/ inaccessible (<a href="http://i.imgur.com/6B7NVTZ.png" title="screenshot">screenshot</a>).</dd>
+    <dt>upload_file</dt>
+    <dd>When denied, the <kbd>Upload files</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/OwYiNzo.png" title="screenshot">screenshot</a>).</dd>
+    <dt>create_new_folder</dt>
+    <dd>When denied, the <kbd>Create folder</kbd> link is hidden/ inaccessible (<a href="http://i.imgur.com/beGsCuQ.png" title="screenshot">screenshot</a>).</dd>
+    <dt>delete_uploads</dt>
+    <dd>When denied, the <kbd>X</kbd> (delete) button of files is hidden/ inaccessible (<a href="http://i.imgur.com/rDrRHUo.png" title="screenshot">screenshot</a>).</dd>
+</dl>
+<hr>
 
 ### Theme tab
-access_theme.php  
-access_theme-edit.php  
-access_components.php  
-access_sitemap.php  
-change_theme  
-create_components  
-delete_components  
+
+<dl>
+    <dt>access_theme.php
+    <dd>When denied, the <kbd>Theme</kbd> tab in the top navigation is inaccessible (<a href="http://i.imgur.com/IAF0819.png" title="screenshot">screenshot</a>).</dd>
+    <dt>access_theme-edit.php</dt>
+    <dd>When denied, the <kbd>Edit theme</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/FLdC07M.png" title="screenshot">screenshot</a>).</dd>
+    <dt>access_components.php</dt>
+    <dd>When denied, the <kbd>Edit components</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/mOr3O1E.png" title="screenshot">screenshot</a>).</dd>
+    <dt>access_sitemap.php</dt>
+    <dd>When denied, the <kbd>View sitemap</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/vWGIMQS.png" title="screenshot">screenshot</a>).</dd>
+    <dt>change_theme</dt>
+    <dd>When denied, the user cannot change the website theme (<a href="http://i.imgur.com/DLlKpC8.png" title="screenshot">screenshot</a>).</dd>
+    <dt>create_components</dt> 
+    <dd>When denied, the <kbd>ADD COMPONENT</kbd> button of the components page is hidden/ inaccessible (<a href="http://i.imgur.com/nE0x1tL.png" title="screenshot">screenshot</a>).</dd>
+    <dt>delete_components</dt>
+    <dd>When denied, the <kbd>X</kbd> (delete) button of components is hidden/ inaccessible (<a href="http://i.imgur.com/c3j9g6X.png" title="screenshot">screenshot</a>).</dd>
+</dl>
+<hr>
 
 ### Backups tab
-backups.php
-access_backups.php  
-access_archive.php  
-access_backup-edit.php  
-delete_all_backups  
-delete_single_backup  
-delete_archive  
-restore_backup  
+
+<dl>
+    <dt>access_backups.php</dt>
+    <dd>When denied, the <kbd>Backups</kbd> tab in the top navigation is inaccessible (<a href="http://i.imgur.com/gND9HDm.png" title="screenshot">screenshot</a>).</dd>
+    <dt>access_archive.php</dt>
+    <dd>When denied, the <kbd>Website Archives</kbd> sidebar item is hidden/ inaccessible. </dd>
+    <dt>access_backup-edit.php</dt>
+    <dd></dd>
+    <dt>delete_all_backups</dt>
+    <dd></dd>
+    <dt>delete_single_backup</dt>
+    <dd></dd>
+    <dt>delete_archive</dt>
+    <dd></dd>
+    <dt>restore_backup</dt>
+    <dd></dd>
+</dl>
+<hr>
 
 ### Plugins tab
-plugins.php
-access_plugins.php  
-toggle_plugin  
-deactivate_plugin  
+
+<dl>
+    <dt>access_plugins.php</dt>
+    <dd>When denied, the <kbd>Plugins</kbd> tab in the top navigation is hidden/ inaccessible (<a href="http://i.imgur.com/wSAhxvq.png" title="screenshot">screenshot</a>).</dd>
+    <dt>toggle_plugin</dt>
+    <dd>When denied, the user cannot enable/ disable plugins (<a href="http://i.imgur.com/IxyRkEl.png" title="screenshot">screenshot</a>).</dd>
+    <dt>deactivate_plugin</dt>
+    <dd>When denied, the user can enable, but cannot disable plugins (<a href="http://i.imgur.com/aXX8sEP.png" title="screenshot">screenshot</a>).</dd>
+</dl>
+<hr>
 
 ### Settings tab
-settings/health-check.php
-access_settings.php  
-access_health-check.php  
-access_support.php  
-change_settings
+
+<dl>
+    <dt>access_settings.php</dt>
+    <dd>When denied, the <kbd>Settings</kbd> tab in the top navigation is hidden/ inaccessible (<a href="http://i.imgur.com/E4bPB1A.png" title="screenshot">screenshot</a>).</dd>
+    <dt>change_settings</dt>
+    <dd>When denied, the <em>Website settings</em> section is hidden/ inaccessible (<a href="http://i.imgur.com/YK9Ny6v.png" title="screenshot">screenshot</a>).</dd>
+</dl>
+
+### Support tab
+
+<dl>
+    <dt>access_support.php</dt>
+    <dd>When denied, the <kbd>Support</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/gZ1bmYu.png" title="screenshot">screenshot</a>).
+    <dt>access_health-check.php</dt>
+    <dd>When denied, the <kbd>Health-check</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/gZ1bmYu.png" title="screenshot">screenshot</a>).
+</dl>
+*Note:* if both **access_support.php** and **access_health-check.php** are denied, the <kbd>Support</kbd> tab in the top navigation will be hidden (<a href="http://i.imgur.com/6OZRygY.png" title="screenshot">screenshot</a>).
