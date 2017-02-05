@@ -3,17 +3,15 @@
 
 <dl>
     <dt>access_pages.php</dt>
-    <dd>When denied, the <kbd>Pages</kbd> tab in the top navigation is inaccessible.</dd>
+    <dd>When denied, the <kbd>Pages</kbd> tab in the top navigation is inaccessible.<a href="http://i.imgur.com/Dm8Bkm4.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>access_edit.php</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>Create New Page</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/X1hKXrV.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>access_menu-manager.php</dt>
-    <dd></dd>
-    <dt>edit_existing_page</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>Menu Manager</kbd> sidebar item is hidden/ inaccessible (<a href="http://i.imgur.com/nWwFLwF.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>delete_page</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>X</kbd> (delete) button of pages is hidden/ inaccessible (<a href="http://i.imgur.com/FomoCvw.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>edit_page_options</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>PAGE OPTIONS</kbd> button of a page is hidden/ inaccessible (<a href="http://i.imgur.com/3teJ7yR.png" title="screenshot" target="_blank">screenshot</a>).</dd>
 </dl>
 <hr>
 
@@ -57,17 +55,17 @@
     <dt>access_backups.php</dt>
     <dd>When denied, the <kbd>Backups</kbd> tab in the top navigation is inaccessible (<a href="http://i.imgur.com/gND9HDm.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>access_archive.php</dt>
-    <dd>When denied, the <kbd>Website Archives</kbd> sidebar item is hidden/ inaccessible. </dd>
+    <dd>When denied, the <kbd>Website Archives</kbd> sidebar item is hidden/ inaccessible.(<a href="http://i.imgur.com/jGrPYfC.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>access_backup-edit.php</dt>
-    <dd></dd>
+    <dd>When denied, backup links will redirect to the 'Unauthorized' page.</dd>
     <dt>delete_all_backups</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>DELETE ALL</kbd> button for backups is hidden/ inaccessible <a href="http://i.imgur.com/cGTBDlz.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>delete_single_backup</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>X</kbd> (delete) button of backups is hidden/ inaccessible (<a href="http://i.imgur.com/qkQYjB5.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>delete_archive</dt>
-    <dd></dd>
+    <dd>When denied, the <kbd>X</kbd> (delete) button of archives is hidden/ inaccessible (<a href="http://i.imgur.com/hjCkCeL.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>restore_backup</dt>
-    <dd></dd>
+    <dd>When denied, backups cannot be restored (the <kbd>RESTORE</kbd> button on a backup page is hidden/ inaccessible (<a href="http://i.imgur.com/HpNxKdI.png" title="screenshot" target="_blank">screenshot</a>).</dd>
 </dl>
 <hr>
 
@@ -77,9 +75,9 @@
     <dt>access_plugins.php</dt>
     <dd>When denied, the <kbd>Plugins</kbd> tab in the top navigation is hidden/ inaccessible (<a href="http://i.imgur.com/wSAhxvq.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>toggle_plugin</dt>
-    <dd>When denied, the user cannot enable/ disable plugins (<a href="http://i.imgur.com/IxyRkEl.png" title="screenshot" target="_blank">screenshot</a>).</dd>
+    <dd>When denied, the user cannot enable/ disable plugins; <kbd>Activate</kbd>/ <kbd>Deactivate</kbd> links are hidden (<a href="http://i.imgur.com/IxyRkEl.png" title="screenshot" target="_blank">screenshot</a>).</dd>
     <dt>deactivate_plugin</dt>
-    <dd>When denied, the user can enable, but cannot disable plugins (<a href="http://i.imgur.com/aXX8sEP.png" title="screenshot" target="_blank">screenshot</a>).</dd>
+    <dd>When denied, the user can enable, but cannot disable plugins; <kbd>Deactivate</kbd> links are hidden (<a href="http://i.imgur.com/aXX8sEP.png" title="screenshot" target="_blank">screenshot</a>).</dd>
 </dl>
 <hr>
 
