@@ -1,4 +1,4 @@
-UserMgr a hook for permission and user group registration (`permissions-hook`), 1 hook for back-end (PHP) page access restriction, and 2 filters for front-end (CSS, JS) page access restriction.
+UserMgr provides a hook for permission and user group registration (`permissions-hook`), 1 hook for back-end (PHP) page access restriction, and 2 filters for front-end (CSS, JS) page access restriction.
 
 ## page-access (hook)
 **Description:** This hook is executed after the standard page restrictions are applied (by page name, or plugin id). If your plugin replaces a standard admin page (e.g. I18N replaces `pages.php` with `load.php?id=i18n_base`) or needs additional parameter checks, you can use the `$usermgr->restrict_access` function here or define your own logic.
