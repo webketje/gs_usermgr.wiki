@@ -10,5 +10,35 @@ function myplugin_permissions() {
 }
 add_action('permissions-hook', 'myplugin_permissions');
 ````
+Now if a user doesn't have this permission loading `load.php?id=myplugin` will redirect to `admin/unauthorized.php`.
+If your plugin also provides a URL with `$_GET` or `$_POST` parameters, you can modify the function like this:
+````
+function myplugin_permissions() {
+  $usrmgr = usermgr();
+  $usrmgr->register('permissions', 'access_plugin_myplugin');
+  $usrmgr->register('permissions', 'myplugin_dosomething'); // with URL load.php?id=myplugin&do=something
+  $usrmgr->register('permissions', 'myplugin_deactivate');  // with URL plugins.php?set=myplugin
+}
+add_action('permissions-hook', 'myplugin_permissions');
+````
+Then you could act upon those permissions like so:
+````
+function myplugin_access() {
+  global $page, $live_plugins;
+  $usrmgr = usermgr();
+  $user   = current_user();
 
+  if ($page === 'myplugin' && isset($_GET['do']) && $user->cannot('myplugin_dosomething')) 
+     $usrmgr->restrict_access();
+  if ($page === 'plugins' && @$_GET['set'] === 'myplugin' && $user->cannot('myplugin_deactivate') && $live_plugins['myplugin'] === 'true') 
+     $usrmgr->restrict_access();
+}
+add_action('page_access', 'myplugin_access');
+````
+This blocks PHP access, but if your plugin adds a sidebar item or a top navigation tab, you might want to hide some CSS:
+````
+function myplugin_css($style, $user) {
+}
+add_filter('permissions-css', 'myplugin_css');
+````
 
