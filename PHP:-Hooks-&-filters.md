@@ -9,12 +9,13 @@ UserMgr provides a hook for permission and user group registration (`permissions
 function i18n_base_pages_access() {
   $usermgr = usermgr();
   $current_user = current_user();
-  if ($current_user->cannot('access_pages.php')) {
+  if ($current_user->cannot('access_pages')) {
     $usermgr->restrict_access();
   }
 }
 
-add_action('page-access', 'i18n_base_pages_access');
+if (myself(false) === 'pages.php')
+  add_action('page-access', 'i18n_base_pages_access');
 ````
 <hr>
 
@@ -49,7 +50,7 @@ add_action('permissions-hook', 'myfunction');
 
 ````
 function myfunction($current_user, $style) {
-  if ($current_user->cannot('access_pages.php'))
+  if ($current_user->cannot('access_pages'))
     $style .= ' #nav_pages { display: none; }';
   return $style;
 }
@@ -64,7 +65,7 @@ add_filter('permissions-css', 'myfunction');
 
 ````
 function myfunction($current_user, $script) {
-  if ($current_user->cannot('access_pages.php'))
+  if ($current_user->cannot('access_pages'))
     $script .= ' document.getElementById(\'nav_pages\').style.display = \'none\';';
   return $script;
 }
