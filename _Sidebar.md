@@ -1,4 +1,4 @@
-# [[GS UsrMgr|GS-UsrMgr]]
+# [[GS UsrMgr|Home]]
 * [[Installation|GS-UsrMgr#installation]]
 * [[Quick test|GS-UsrMgr#quick-test]]
 * [[How it works|GS-UsrMgr#how-it-works]]
