@@ -21,12 +21,12 @@ _Users_ belong to a _user group_. A _user group_ is just a collection of zero to
 
 ### Permissions
 __Permissions__ can be page access (PHP) or sidebar/ page section/ button etc. access (CSS/ Javascript). Even if a user somehow manages to find a link to an unauthorized page, page access restrictions will redirect them to an "Unauthorized" page. Permissions can be _granted_ or _denied_ to _user groups_. Access to `logout.php`, `index.php` (login), `load.php` (plugin base), and `unauthorized.php` files can not be restricted.  
-[[Read more about working with permissions|permissions]].  
+[[Read more about working with permissions|How-to:-Plugin-permissions]].  
 [[View the list of standard permissions|standard-permissions]].
 
 ### User groups
 __User groups__ are _granted_ no permissions by default, except for the `admin` group, which has all permissions at all times. User groups can _extend_ other user groups: they will then inherit all permissions from the extended user group. They can also be _granted_ or _denied_ additional permissions.  
-[[Read more about working with user groups|usergroups]].   
+[[Read more about working with user groups|How-to:-User-groups]].   
 [[View the list of standard user groups|standard-usergroups]].
 
 ### Users
