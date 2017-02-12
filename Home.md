@@ -11,7 +11,7 @@ Unzip the plugin to the `plugins` directory of your GS installation.
 
 ## Quick test
 
-Add the node `<GROUP>editor</GROUP>` to your user XML file in `/data/users/`, and reload the admin dashboard. You should see the difference.
+Add the node `<GROUP>publisher</GROUP>` to your user XML file in `/data/users/`, and reload the admin dashboard. You should see the difference.
 
 ## How it works
 
