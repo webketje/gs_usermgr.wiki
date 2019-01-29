@@ -1,5 +1,5 @@
 # [[GS UserMgr|Home]]
-* [[Installation|Home#installation]]
+* [Installation](#installation)
 * [[Quick test|Home#quick-test]]
 * [[How it works|Home#how-it-works]]
   * [[Permissions|Home#permissions]]
