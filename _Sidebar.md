@@ -1,4 +1,4 @@
-# [[GS UsrMgr|Home]]
+# [[GS UserMgr|Home]]
 * [[Installation|Home#installation]]
 * [[Quick test|Home#quick-test]]
 * [[How it works|Home#how-it-works]]
@@ -14,3 +14,4 @@
   * [[permissions-hook (hook)|PHP:-Hooks-and-filters#permissions-hook-hook]]
   * [[permissions-css (filter)|PHP:-Hooks-and-filters#permissions-css-filter]]
   * [[permissions-js (filter)|PHP:-Hooks-and-filters#permissions-js-filter]]
+* [[PHP API|PHP:-API]]
