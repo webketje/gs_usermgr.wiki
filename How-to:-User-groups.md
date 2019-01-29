@@ -13,7 +13,7 @@ Suppose your only other user (except yourself) is 'getsimple-user'. You have a u
 The easiest way to create a group, is simply copying one of the existing standard user groups, and giving it another filename and `<name>` node value.
 The following is an example of a user group file *(publisher.xml)*:
 
-````
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
   <extend>admin</extend>
@@ -39,7 +39,7 @@ The following is an example of a user group file *(publisher.xml)*:
     <permission>restore_backup</permission>
   </deny>
 </item>
-````
+```
 The name of the file (without the extension) is the group name.  
 The `<extend>` node (optional) is the ID of the group on which this group is based. That means the group will get the same base permissions as the `<extend>` group. Additional permissions can be granted to/ denied from that base. Groups with the `admin` group as base are certain to have newly added permissions granted by default.  
 _Note: because the admin role has all permissions granted, granting it new permissions will have no effect._  
@@ -49,21 +49,21 @@ The `<grant>` node (optional) indicates permissions that should be *granted* for
 Some other examples:
 
 #### Group with NO permissions (except profile, login/out)
-````
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <item></item>
-````
+```
 
 #### Group with ALL permissions (also newly registered ones)
-````
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
   <extend>admin</extend>
 </item>
-````
+```
 
 #### Group with limited, fixed permissions 
-````
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
   <grant>
@@ -76,13 +76,13 @@ Some other examples:
     <permission>access_profile</permission>
   </grant>
 </item>
-````
+```
 
 ## PHP API
 
 New user groups can _be registered_, if they haven't been registered previously. For example, you could create a group that is not allowed to delete anything: pages, files, archives, etc.
 
-````
+```php
 $usrmgr = usermgr();
 
 $nodelete_group_definition = array(
@@ -94,31 +94,31 @@ $nodelete_group_definition = array(
 $nodelete_group = UserGroup::create('custom_group');
 $usrmgr->register('groups', $nodelete_group);
 // or $usrmgr->groups->register($nodelete_group);
-````
+```
 Existing user groups can be _granted_ or _denied_ additional permissions:
 
-````
+```php
 $usrmgr = usermgr();
 $publisher = $usrmgr->get('groups', 'publisher');
 
 $publisher->grant('access_deletefile', 'access_theme');
 $publisher->deny('access_files');
-````
+```
 
 User groups can _extend_ existing user groups, inheriting all the granted and denied permissions. 
 
-````
+```php
 $usermgr = usermgr();
 $group = $usermgr->get('groups', 'publisher');
 $admin_group = $usrmgr->get('groups', 'admin');
 $group->extend('admin');
 $manager->extend('editor', array('additional_perm1', 'additional_perm2'));
-````
+```
 
 All permissions granted to a user group can be consulted:
 
-````
+```php
 $usermgr = usermgr();
 $publisher = $usermgr->get('groups', 'publisher');
 debugLog($publisher->permissions());
-````
+```
