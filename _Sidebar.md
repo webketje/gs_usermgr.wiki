@@ -1,10 +1,10 @@
-# [[GS UserMgr|Home]]
+# [GS UserMgr]()
 * [Installation](#installation)
-* [[Quick test|Home#quick-test]]
-* [[How it works|Home#how-it-works]]
-  * [[Permissions|Home#permissions]]
-  * [[User groups|Home#user-groups]]
-  * [[Users|Home#users]]
+* [Quick test](#quick-test)
+* [How it works](#how-it-works)
+  * [Permissions](#permissions)
+  * [User groups](#user-groups)
+  * [Users](#users)
 * [[Permissions|How-to:-plugin-permissions]]
   * [[Standard permissions|standard-permissions]]
 * [[User groups|How-to:-user-groups]]
