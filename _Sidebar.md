@@ -7,7 +7,6 @@
   * [[Users|Home#users]]
 * [[Permissions|How-to:-plugin-permissions]]
   * [[Standard permissions|standard-permissions]]
-  * [[Plugin permissions|plugin-permissions]]
 * [[User groups|How-to:-user-groups]]
   * [[Standard user groups|standard-usergroups]]
 * [[Hooks & filters|PHP:-hooks-&-filters]]
