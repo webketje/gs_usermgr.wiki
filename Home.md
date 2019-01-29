@@ -29,5 +29,4 @@ __User groups__ are _granted_ no permissions by default, except for the `admin` 
 [[View the list of standard user groups|standard-usergroups]].
 
 ### Users
-__Users__ are all admin by default. In order to assign a user to a user group with limited permissions, the `user.xml` file must contain a node `<GROUP>group_name</GROUP>`, and the `group_name.xml` file must exist in `/data/user_groups/`. You can find the `user.xml` files in the `/data/users/` directory. Users can be manipulated in PHP easily.  
-[[Read more about working with users|users]].  
+__Users__ are all admin by default. In order to assign a user to a user group with limited permissions, the `user.xml` file must contain a node `<GROUP>group_name</GROUP>`, and the `group_name.xml` file must exist in `/data/user_groups/`. You can find the `user.xml` files in the `/data/users/` directory. Users can be manipulated in PHP easily. 
